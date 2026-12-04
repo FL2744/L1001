@@ -98,20 +98,3 @@ environment and reinstall the requirements in your project directory:
 source .venv/bin/activate
 python3 -m pip install --upgrade -r requirements_long_work_translator_html.txt
 ```
-
-## Common mistake: `Invalid requirement: '"""'`
-
-This happens when the Python script is mistakenly passed to `pip` as a
-requirements file:
-
-```bash
-# Incorrect
-python3 -m pip install -r L1001.py
-```
-
-Use the requirements file for installation, then run the Python script:
-
-```bash
-python3 -m pip install -r requirements_long_work_translator_html.txt
-python3 L1001.py
-```
