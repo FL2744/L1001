@@ -1,6 +1,6 @@
 # L1001 Translator 
 
-<img src="/assets/L1001-visual.png" alt="L1001"
+![L1001](L1001-visual.png)
 
 A native translation workspace powered by the L1001 Python engine, with editable source and target columns, guidance for long works, and recoverable translation progress.
 
