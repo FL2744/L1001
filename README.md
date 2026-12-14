@@ -2,6 +2,7 @@
   <img src="L1001-visual-cropped.png" alt="L1001 visual" width="375">
 </p>
 
+**L1001**
 
 A native translation workspace powered by the L1001 Python engine, with editable source and target columns, guidance for long works, and recoverable translation progress.
 
