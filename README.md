@@ -1,4 +1,5 @@
 <img src="L1001-visual.png" alt="L1001 visual" width="500">
+
 A native translation workspace powered by the L1001 Python engine, with editable source and target columns, guidance for long works, and recoverable translation progress.
 
 **[Download L1001 0.1](https://github.com/FL2744/L1001/releases/tag/v0.1)** — Apple Silicon · macOS 15+ · Developer ID signed and notarized.
