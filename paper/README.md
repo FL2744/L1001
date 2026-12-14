@@ -1,11 +1,7 @@
-<div align="left">
+Technical paper: [PDF](L1001.pdf) · [LaTeX](L1001.tex) · [Markdown](L1001.md) · [Source bundle](L1001-Source.zip)
 
-# Technical paper
+# L1001: A Native macOS Workspace for Stateful Document Translation
 
-[PDF](Technical-Paper.pdf) · [LaTeX](main.tex) · [Markdown](TECHNICAL_PAPER.md) · [Source bundle](Technical-Paper-Source.zip)
+William Taggart · Virginia Tech · December 13, 2026
 
-Build with `tectonic main.tex`, or run LaTeX and BibTeX with the `acmart` class installed. The source bundle contains the bibliography and figure assets.
-
-Implementation inspected at commit `ec539ee565f2f0acd50baa3fcf61d65b76fcf67a`. Browser screenshots were captured from the public application; KOALA captures use the installed native application. See `SCREENSHOTS.json` for capture provenance.
-
-</div>
+Build with `tectonic L1001.tex`.

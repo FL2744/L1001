@@ -1,20 +1,52 @@
-![L1001 logo](L1001-visual.png)
+# L1001 for macOS
 
-<div align="left">
+<img src="native/Assets/L1001-icon.png" alt="L1001 icon" width="160">
 
-Technical paper: [PDF](paper/Technical-Paper.pdf) · [LaTeX](paper/main.tex) · [Markdown](paper/TECHNICAL_PAPER.md) · [Source bundle](paper/Technical-Paper-Source.zip)
+A native translation workspace powered by the L1001 Python engine, with editable source and target columns, guidance for long works, and recoverable translation progress.
 
-</div>
+**[Download L1001 0.1](https://github.com/FL2744/L1001/releases/tag/v0.1)** — Apple Silicon · macOS 15+ · Developer ID signed and notarized.
 
+Technical paper: [PDF](paper/L1001.pdf) · [LaTeX](paper/L1001.tex) · [Markdown](paper/L1001.md) · [Source bundle](paper/L1001-Source.zip)
 
-# L1001: Translation at Scale
+![Native source and target workspace](paper/figures/native-workspace.png)
 
-`L1001.py` translates long `.txt`, `.rtf`, or `.docx` works and
-produces a standalone HTML document. It processes the source in chunks, keeps
-continuity information between chunks, retries temporary API failures, and
-saves checkpoints so interrupted translations can be resumed.
+*Source and target editing with prepared English/French demonstration text.*
 
-Web implementation here: [https://l1001.vt.domains/l1001.html](https://l1001.vt.domains/l1001.html)
+## Start translating
+
+1. Download and unzip the release, move **L1001.app** to Applications, and open it. Python is bundled.
+2. In **Connection**, choose **OpenAI** or **Virginia Tech ARC** and supply your own API key. The OpenAI default is **gpt-6-luna**; fetch available models or enter another compatible model ID.
+3. Import **DOCX, HTML, Markdown, RTF, or TXT**, or type into the source column.
+4. Set languages, style, and translation guidance, then choose **Translate / Resume**.
+5. Refine the target and export **DOCX, HTML, Markdown, RTF, or TXT**. Save a `.l1001` project to keep both columns and settings.
+
+## Guide a long work
+
+The Python engine retains paragraph-aware token chunking, preceding source/target context, continuity notes, shared entity spellings, optional annotations and endnotes, retry handling, and atomic checkpoints. Seven translation styles and free-form instructions let you specify audience, terminology, tone, and formatting.
+
+![Native guidance controls](paper/figures/native-guidance.png)
+
+*Work metadata, translation guidance, chunk size, and annotation controls.*
+
+## Keys and local files
+
+Keys stay in memory unless you choose **Save to dotfile**. Saved keys use `~/.l1001-credentials.json`, a plaintext JSON file with owner-only permissions (`0600`), with separate OpenAI and VT ARC entries. The app does not use Keychain. Keys are excluded from projects, draft recovery, and checkpoints.
+
+Documents and guidance are sent to the selected provider when translation starts. Draft recovery and checkpoints live in `~/Library/Application Support/L1001/`. Import, editing, and export work locally.
+
+![Native connection controls](paper/figures/native-connection.png)
+
+*Provider selection, optional dotfile storage, and model controls.*
+
+## Editing and format limits
+
+Both columns edit Markdown text. Basic document structure and emphasis are normalized on import; complex Word layouts, images, comments, tracked changes, and page geometry are not preserved. Check imported content and review model output and annotations before publication. Resuming translation can replace manual target edits; save a project copy first.
+
+See the [native app guide](native/README.md) for build instructions, implementation details, and verification. The release includes an Apple Silicon binary. macOS 15 compatibility was checked through deployment targets and bundled-binary audits; a separate macOS 15 runtime test was not performed.
+
+## Python command-line version
+
+The original `L1001.py` remains available for terminal workflows. It accepts TXT, RTF, and DOCX and produces standalone HTML. Its defaults and checkpoint format are separate from the native app.
 
 ## First-time setup on macOS
 

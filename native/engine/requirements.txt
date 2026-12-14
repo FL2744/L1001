@@ -1,0 +1,9 @@
+openai>=1.0.0
+python-dotenv>=1.0.0
+tiktoken>=0.7.0
+python-docx>=1.1.0
+charset-normalizer>=3.3.0
+markdownify>=1.0
+Markdown>=3.7
+beautifulsoup4>=4.12
+pyinstaller>=6.0

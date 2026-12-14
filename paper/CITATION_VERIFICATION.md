@@ -50,3 +50,7 @@ DOI: 10.18653/v1/W15-3049
 
 Checks: Crossref registered metadata; DOI resolver metadata title match.
 
+
+## Native revision, December 13, 2026
+
+The nine retained research references were refreshed against their primary ACL Anthology or arXiv records. The JupyterLite documentation reference was removed because it does not describe native execution. BLEU page range corrected to 311–318. Existing corroboration records above were retained; this revision does not claim a new three-way audit of every source. PDF and Markdown use the same bibliography order.

@@ -1,24 +1,38 @@
-[
-  {
-    "file": "figures/screenshot-01.png",
-    "capture": "l1001-01.jpg",
-    "crop": [
-      20,
-      20,
-      1240,
-      1015
-    ],
-    "caption": "The browser workspace before translation: provider, source document, language, style, preview, and download controls."
-  },
-  {
-    "file": "figures/screenshot-05.png",
-    "capture": "l1001-05.jpg",
-    "crop": [
-      20,
-      2540,
-      1240,
-      3240
-    ],
-    "caption": "The embedded JupyterLite workspace runs browser-side Python in a temporary kernel."
-  }
-]
+{
+  "capture_date": "2026-12-13",
+  "application": "L1001 native macOS 0.1",
+  "context": "Prepared bilingual demonstration text; not model evaluation. Empty key field.",
+  "method": "Live native app captures; pointer moved to title bar; rectangular crops only. Final crops visually inspected for pointer/hover artifacts.",
+  "figures": [
+    {
+      "file": "figures/native-workspace.png",
+      "original": "build/captures/l1001-workspace.png",
+      "crop": [
+        0,
+        325,
+        3664,
+        1380
+      ]
+    },
+    {
+      "file": "figures/native-guidance.png",
+      "original": "build/captures/l1001-guidance.png",
+      "crop": [
+        525,
+        350,
+        3630,
+        2130
+      ]
+    },
+    {
+      "file": "figures/native-connection.png",
+      "original": "build/captures/l1001-connection.png",
+      "crop": [
+        525,
+        350,
+        3630,
+        1550
+      ]
+    }
+  ]
+}
