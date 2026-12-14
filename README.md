@@ -1,5 +1,5 @@
 <p>
-  <img src="L1001-visual.png" alt="L1001 visual" width="500">
+  <img src="L1001-visual-cropped.png" alt="L1001 visual" width="375">
 </p>
 
 
