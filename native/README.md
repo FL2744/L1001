@@ -61,3 +61,5 @@ Automated tests cover multilingual round trips through all five formats, DOCX ta
 ## Release signing
 
 For a distributable build, use a Python interpreter and dependencies whose deployment targets support macOS 15. Set `PYTHON_BIN` to its virtual-environment interpreter when running `scripts/build.sh`. `scripts/sign-release.py` audits every bundled Mach-O binary before Developer ID signing. `scripts/release.sh` submits for notarization, staples the ticket, verifies Gatekeeper acceptance, and writes the distribution ZIP and checksums. Signing identity and notary profile are supplied through environment variables; see the script. The public 0.1 package is Apple Silicon only.
+
+The icon is compiled from `Assets/L1001.icon` using Xcode’s asset compiler, with a native icon catalog for macOS 26+ and a generated ICNS fallback for macOS 15. Build 2 of version 0.1 corrects the inset gray icon frame.

@@ -2,3 +2,7 @@ Generated with the built-in image_gen tool.
 Reference: ../../L1001-visual.png
 
 Use case: logo-brand. Create one polished macOS app icon for L1001, based closely on the provided reference brand illustration. Reference image is brand/style reference, not an exact crop target. Square 1024x1024 canvas. A large centered rounded-square navy tile with macOS-style continuous corners and a small transparent margin outside the tile. Inside: the same elegant right-facing woman's profile with flowing dark hair, warm golden face, simplified gold hair jewelry and one distinctive round gold earring. Preserve the reference's dignified expression and rich deep-blue and gold palette. A single gold crescent moon in the upper right; a very simplified understated golden skyline at bottom right. Patterned gold-and-teal shoulder in lower left. Refined graphic illustration with subtle enamel-like depth and clean strong silhouettes. Portrait fills most of the tile and remains recognizable at 32px. Simplify tiny beads, stars and architectural detail aggressively. No text, no letters, no numerals, no slogan, no white disk, no outside frame, no presentation mockup. Final production app-icon asset only, straight-on square composition. Outside rounded tile genuinely transparent.
+
+Build 2: original generated artwork is retained in L1001.icon/Assets/Portrait.png.
+Icon Composer places that artwork at scale 0.87 over a navy fill, with glass disabled,
+to fill the system tile while leaving headroom. L1001-icon.png is its native preview.

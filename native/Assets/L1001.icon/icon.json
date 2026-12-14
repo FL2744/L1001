@@ -1,0 +1,34 @@
+{
+  "fill": {
+    "solid": "extended-srgb:0.015,0.075,0.15,1.0"
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "glass": false,
+          "image-name": "Portrait.png",
+          "name": "L1001 portrait",
+          "position": {
+            "scale": 0.87,
+            "translation-in-points": [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.0
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.0
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}
