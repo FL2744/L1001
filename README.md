@@ -1,4 +1,4 @@
-# L1001 for macOS
+# L1001 Translator 
 
 <img src="native/Assets/L1001-icon.png" alt="L1001 icon" width="160">
 
